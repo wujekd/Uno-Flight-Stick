@@ -1,0 +1,29 @@
+# Build and distribution outputs
+.pio/
+.pioenvs/
+.piolibdeps/
+release/
+build/
+bin/
+obj/
+*.hex
+*.elf
+*.dll
+*.pdb
+*.exe
+*.zip
+
+# Machine-specific files
+tools/before-uno.txt
+*.log
+FlightBridge-diagnostics.txt
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+.env
+.env.*
+*.pfx
+*.key

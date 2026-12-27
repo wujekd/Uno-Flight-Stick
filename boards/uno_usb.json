@@ -1,0 +1,7 @@
+{
+ "name":"Uno Rev3 USB processor (4 KB reserved for DFU)",
+ "vendor":"Arduino",
+ "url":"https://docs.arduino.cc/hardware/uno-rev3/",
+ "build":{"mcu":"atmega16u2","f_cpu":"16000000L"},
+ "upload":{"maximum_ram_size":512,"maximum_size":12288,"protocol":"custom"}
+}
